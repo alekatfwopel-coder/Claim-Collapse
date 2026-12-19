@@ -1,0 +1,5 @@
+# Godot 4 cache and import data
+.godot/
+*.import
+# Generated maps and screenshots from local runs
+/out/
