@@ -1,0 +1,311 @@
+{
+  "_comment": "Map generator settings. See the 'Map generator v0.1' tab of the design doc. Percentages are 0-1.",
+  "canvas": {
+    "width": 1600,
+    "height": 900,
+    "margin": 60,
+    "min_spacing": 80
+  },
+  "ages": {
+    "1": {
+      "cities": [
+        14,
+        16
+      ],
+      "independents": [
+        1,
+        1
+      ],
+      "independent_size": [
+        2,
+        2
+      ],
+      "capital_distance": [
+        4,
+        5
+      ],
+      "starting_villages": 2
+    },
+    "2": {
+      "cities": [
+        17,
+        19
+      ],
+      "independents": [
+        2,
+        2
+      ],
+      "independent_size": [
+        2,
+        2
+      ],
+      "capital_distance": [
+        5,
+        6
+      ],
+      "starting_villages": 2
+    },
+    "3": {
+      "cities": [
+        20,
+        22
+      ],
+      "independents": [
+        2,
+        3
+      ],
+      "independent_size": [
+        2,
+        3
+      ],
+      "capital_distance": [
+        5,
+        7
+      ],
+      "starting_villages": 2
+    }
+  },
+  "biomes": {
+    "archipelago": {
+      "display_name": "Archipelago",
+      "mask": "islands",
+      "islands": [
+        4,
+        7
+      ],
+      "link_mix": {
+        "sea": 0.5,
+        "river": 0.0,
+        "road": 0.45,
+        "trail": 0.05
+      },
+      "links_per_city": 1.45,
+      "settler_required": 0.25,
+      "goods": {
+        "sugar": 3,
+        "spice": 2
+      },
+      "special": "storms"
+    },
+    "jungle": {
+      "display_name": "Jungle",
+      "mask": "mainland",
+      "link_mix": {
+        "sea": 0.0,
+        "river": 0.2,
+        "road": 0.3,
+        "trail": 0.5
+      },
+      "links_per_city": 1.5,
+      "settler_required": 0.4,
+      "goods": {
+        "spice": 2,
+        "silver": 1
+      },
+      "special": "fever"
+    },
+    "great_river": {
+      "display_name": "Great River",
+      "mask": "river",
+      "tributaries": [
+        2,
+        3
+      ],
+      "link_mix": {
+        "sea": 0.1,
+        "river": 0.45,
+        "road": 0.4,
+        "trail": 0.05
+      },
+      "links_per_city": 1.4,
+      "settler_required": 0.3,
+      "goods": {
+        "fur": 2,
+        "sugar": 2
+      },
+      "special": "flood_season"
+    },
+    "desert": {
+      "display_name": "Desert",
+      "mask": "oases",
+      "oases": [
+        4,
+        6
+      ],
+      "link_mix": {
+        "sea": 0.05,
+        "river": 0.0,
+        "road": 0.7,
+        "trail": 0.25
+      },
+      "links_per_city": 1.5,
+      "settler_required": 0.2,
+      "goods": {
+        "silver": 3
+      },
+      "special": "supply"
+    },
+    "frozen_frontier": {
+      "display_name": "Frozen Frontier",
+      "mask": "lakes",
+      "lakes": [
+        2,
+        4
+      ],
+      "link_mix": {
+        "sea": 0.0,
+        "river": 0.4,
+        "road": 0.45,
+        "trail": 0.15
+      },
+      "links_per_city": 1.4,
+      "settler_required": 0.35,
+      "goods": {
+        "fur": 3
+      },
+      "special": "winter"
+    }
+  },
+  "names": {
+    "archipelago": {
+      "start": [
+        "Ilo",
+        "Mara",
+        "Tua",
+        "Sel",
+        "Cora",
+        "Vey",
+        "Pala",
+        "Ono",
+        "Rhe",
+        "Kai",
+        "Lun",
+        "Esa"
+      ],
+      "end": [
+        "ra",
+        "nde",
+        "lio",
+        "vey",
+        "sa",
+        "mo",
+        "tel",
+        "rin",
+        "ka",
+        "nu"
+      ]
+    },
+    "jungle": {
+      "start": [
+        "Oxa",
+        "Tzel",
+        "Mabu",
+        "Quin",
+        "Yal",
+        "Ira",
+        "Chul",
+        "Neb",
+        "Hua",
+        "Tol",
+        "Zan",
+        "Ume"
+      ],
+      "end": [
+        "tan",
+        "ca",
+        "pec",
+        "lu",
+        "mba",
+        "co",
+        "ra",
+        "chi",
+        "nal",
+        "qua"
+      ]
+    },
+    "great_river": {
+      "start": [
+        "Fen",
+        "Brac",
+        "Ost",
+        "Wil",
+        "Merr",
+        "Cal",
+        "Dun",
+        "Har",
+        "Lis",
+        "Ror",
+        "Tam",
+        "Ver"
+      ],
+      "end": [
+        "ford",
+        "mouth",
+        "wick",
+        "bank",
+        "holm",
+        "ey",
+        "ham",
+        "mere",
+        "brook",
+        "ing"
+      ]
+    },
+    "desert": {
+      "start": [
+        "Qar",
+        "Zah",
+        "Sab",
+        "Dum",
+        "Ain",
+        "Kef",
+        "Tam",
+        "Raz",
+        "Bel",
+        "Ouz",
+        "Mir",
+        "Has"
+      ],
+      "end": [
+        "ra",
+        "ir",
+        "esh",
+        "ana",
+        "oud",
+        "un",
+        "ita",
+        "ab",
+        "il",
+        "assa"
+      ]
+    },
+    "frozen_frontier": {
+      "start": [
+        "Grey",
+        "Hol",
+        "Stav",
+        "Kel",
+        "Nor",
+        "Brim",
+        "Frost",
+        "Elk",
+        "Tarn",
+        "Vid",
+        "Skel",
+        "Rook"
+      ],
+      "end": [
+        "mark",
+        "stead",
+        "vik",
+        "fell",
+        "water",
+        "hope",
+        "ness",
+        "gard",
+        "moor",
+        "pine"
+      ]
+    }
+  }
+}

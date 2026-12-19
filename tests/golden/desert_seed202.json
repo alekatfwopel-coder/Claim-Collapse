@@ -1,0 +1,457 @@
+{
+  "age": 1,
+  "attempt_seed": 1967051884,
+  "biome": "desert",
+  "canvas": [
+    1600.0,
+    900.0
+  ],
+  "capitals": {
+    "player": "c03",
+    "rival": "c11"
+  },
+  "checks": {
+    "capital_distance": 4,
+    "capital_distance_ok": true,
+    "connected": true,
+    "degree_ok": true,
+    "disjoint_routes": 2,
+    "expansion_room": 3,
+    "hard_ok": true,
+    "home_value": [
+      37.5,
+      33.0
+    ],
+    "home_value_gap": 0.128,
+    "link_mix": {
+      "river": 0.0,
+      "road": 0.74,
+      "sea": 0.0,
+      "trail": 0.26
+    },
+    "middle_centrality": 0.667,
+    "min_spacing": 115.7,
+    "movement_connected": true,
+    "passed": true,
+    "planar": true,
+    "soft_ok": true,
+    "swaps": 2,
+    "tries": 1
+  },
+  "cities": [
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c01",
+      "name": "Kefana",
+      "owner": "player",
+      "pos": [
+        272,
+        367
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c02",
+      "name": "Razra",
+      "owner": "player",
+      "pos": [
+        293,
+        717
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "settler",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c03",
+      "name": "Dumab",
+      "owner": "player",
+      "pos": [
+        380,
+        588
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c04",
+      "name": "Zahassa",
+      "owner": null,
+      "pos": [
+        421,
+        413
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "settler"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.5,
+      "fort": false,
+      "id": "c05",
+      "name": "Mirun",
+      "owner": null,
+      "pos": [
+        385,
+        827
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "coin1",
+        "settler"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.5,
+      "fort": false,
+      "id": "c06",
+      "name": "Belil",
+      "owner": null,
+      "pos": [
+        487,
+        508
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c07",
+      "name": "Tamoud",
+      "owner": null,
+      "pos": [
+        538,
+        385
+      ],
+      "prestige": 2,
+      "settler_required": true,
+      "symbols": [
+        "coin2"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 1.0,
+      "fort": false,
+      "id": "c08",
+      "name": "Razoud",
+      "owner": "ind1",
+      "pos": [
+        924,
+        198
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "wagon",
+        "silver"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c09",
+      "name": "Tamana",
+      "owner": null,
+      "pos": [
+        973,
+        312
+      ],
+      "prestige": 3,
+      "settler_required": true,
+      "symbols": [
+        "coin2",
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 1.0,
+      "fort": false,
+      "id": "c10",
+      "name": "Hasana",
+      "owner": null,
+      "pos": [
+        917,
+        713
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c11",
+      "name": "Ouzil",
+      "owner": "rival",
+      "pos": [
+        987,
+        447
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "settler"
+      ],
+      "tags": [],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.5,
+      "fort": false,
+      "id": "c12",
+      "name": "Kefita",
+      "owner": "rival",
+      "pos": [
+        1015,
+        623
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "silver"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c13",
+      "name": "Miroud",
+      "owner": "rival",
+      "pos": [
+        1085,
+        371
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "silver"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 1.0,
+      "fort": false,
+      "id": "c14",
+      "name": "Qaresh",
+      "owner": null,
+      "pos": [
+        1078,
+        837
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "silver",
+        "musket"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c15",
+      "name": "Hasassa",
+      "owner": null,
+      "pos": [
+        1166,
+        607
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "settler"
+      ],
+      "tags": [],
+      "tier": "village"
+    }
+  ],
+  "independents": [
+    {
+      "cities": [
+        "c08"
+      ],
+      "id": "ind1"
+    }
+  ],
+  "links": [
+    {
+      "a": "c02",
+      "b": "c03",
+      "type": "road"
+    },
+    {
+      "a": "c01",
+      "b": "c04",
+      "type": "road"
+    },
+    {
+      "a": "c02",
+      "b": "c05",
+      "type": "road"
+    },
+    {
+      "a": "c04",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c03",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c06",
+      "b": "c07",
+      "type": "road"
+    },
+    {
+      "a": "c04",
+      "b": "c07",
+      "type": "road"
+    },
+    {
+      "a": "c07",
+      "b": "c08",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c09",
+      "type": "road"
+    },
+    {
+      "a": "c07",
+      "b": "c09",
+      "type": "trail"
+    },
+    {
+      "a": "c06",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c10",
+      "type": "trail"
+    },
+    {
+      "a": "c09",
+      "b": "c11",
+      "type": "trail"
+    },
+    {
+      "a": "c11",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c12",
+      "b": "c14",
+      "type": "trail"
+    },
+    {
+      "a": "c10",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c14",
+      "b": "c15",
+      "type": "trail"
+    },
+    {
+      "a": "c12",
+      "b": "c15",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c15",
+      "type": "trail"
+    },
+    {
+      "a": "c01",
+      "b": "c03",
+      "type": "road"
+    }
+  ],
+  "seed": 202,
+  "shape": {
+    "kind": "oases",
+    "rivers": []
+  },
+  "version": 1
+}

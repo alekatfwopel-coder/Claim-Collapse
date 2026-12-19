@@ -1,0 +1,579 @@
+{
+  "age": 1,
+  "attempt_seed": 983525877,
+  "biome": "jungle",
+  "canvas": [
+    1600.0,
+    900.0
+  ],
+  "capitals": {
+    "player": "c04",
+    "rival": "c13"
+  },
+  "checks": {
+    "capital_distance": 5,
+    "capital_distance_ok": true,
+    "connected": true,
+    "degree_ok": true,
+    "disjoint_routes": 2,
+    "expansion_room": 3,
+    "hard_ok": true,
+    "home_value": [
+      27.0,
+      26.0
+    ],
+    "home_value_gap": 0.038,
+    "link_mix": {
+      "river": 0.26,
+      "road": 0.43,
+      "sea": 0.0,
+      "trail": 0.3
+    },
+    "middle_centrality": 0.629,
+    "min_spacing": 192.2,
+    "movement_connected": true,
+    "passed": true,
+    "planar": true,
+    "soft_ok": true,
+    "swaps": 1,
+    "tries": 1
+  },
+  "cities": [
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c01",
+      "name": "Chulpec",
+      "owner": null,
+      "pos": [
+        143,
+        260
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "wagon"
+      ],
+      "tags": [
+        "coastal",
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c02",
+      "name": "Umenal",
+      "owner": "player",
+      "pos": [
+        180,
+        560
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.571,
+      "fort": false,
+      "id": "c03",
+      "name": "Quinnal",
+      "owner": null,
+      "pos": [
+        133,
+        836
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "settler"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c04",
+      "name": "Hualu",
+      "owner": "player",
+      "pos": [
+        348,
+        343
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "boat",
+        "wagon"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c05",
+      "name": "Chulchi",
+      "owner": "player",
+      "pos": [
+        501,
+        222
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "spice"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.857,
+      "fort": false,
+      "id": "c06",
+      "name": "Nebchi",
+      "owner": "ind1",
+      "pos": [
+        509,
+        805
+      ],
+      "prestige": 2,
+      "settler_required": true,
+      "symbols": [
+        "spice",
+        "musket"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": true,
+      "id": "c07",
+      "name": "Oxalu",
+      "owner": null,
+      "pos": [
+        720,
+        239
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "spice",
+        "coin1"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c08",
+      "name": "Huatan",
+      "owner": null,
+      "pos": [
+        875,
+        115
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": true,
+      "id": "c09",
+      "name": "Mabunal",
+      "owner": null,
+      "pos": [
+        845,
+        385
+      ],
+      "prestige": 2,
+      "settler_required": true,
+      "symbols": [
+        "wagon",
+        "settler"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.857,
+      "fort": false,
+      "id": "c10",
+      "name": "Irara",
+      "owner": "ind1",
+      "pos": [
+        918,
+        811
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "silver"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c11",
+      "name": "Mabura",
+      "owner": "rival",
+      "pos": [
+        1198,
+        338
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c12",
+      "name": "Mabulu",
+      "owner": "rival",
+      "pos": [
+        1327,
+        90
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "spice",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c13",
+      "name": "Tzelchi",
+      "owner": "rival",
+      "pos": [
+        1462,
+        299
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.444,
+      "fort": false,
+      "id": "c14",
+      "name": "Tolqua",
+      "owner": null,
+      "pos": [
+        1395,
+        821
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "wagon",
+        "spice"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c15",
+      "name": "Tzelco",
+      "owner": null,
+      "pos": [
+        1515,
+        630
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket"
+      ],
+      "tags": [],
+      "tier": "village"
+    }
+  ],
+  "independents": [
+    {
+      "cities": [
+        "c06",
+        "c10"
+      ],
+      "id": "ind1"
+    }
+  ],
+  "links": [
+    {
+      "a": "c01",
+      "b": "c02",
+      "type": "trail"
+    },
+    {
+      "a": "c02",
+      "b": "c03",
+      "type": "road"
+    },
+    {
+      "a": "c02",
+      "b": "c04",
+      "type": "road"
+    },
+    {
+      "a": "c01",
+      "b": "c04",
+      "type": "river"
+    },
+    {
+      "a": "c04",
+      "b": "c05",
+      "type": "river"
+    },
+    {
+      "a": "c03",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c02",
+      "b": "c06",
+      "type": "trail"
+    },
+    {
+      "a": "c04",
+      "b": "c06",
+      "type": "trail"
+    },
+    {
+      "a": "c05",
+      "b": "c07",
+      "type": "river"
+    },
+    {
+      "a": "c07",
+      "b": "c08",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c09",
+      "type": "trail"
+    },
+    {
+      "a": "c07",
+      "b": "c09",
+      "type": "river"
+    },
+    {
+      "a": "c09",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c06",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c11",
+      "type": "river"
+    },
+    {
+      "a": "c08",
+      "b": "c11",
+      "type": "trail"
+    },
+    {
+      "a": "c11",
+      "b": "c12",
+      "type": "trail"
+    },
+    {
+      "a": "c08",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c12",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c13",
+      "type": "river"
+    },
+    {
+      "a": "c10",
+      "b": "c14",
+      "type": "trail"
+    },
+    {
+      "a": "c13",
+      "b": "c15",
+      "type": "road"
+    },
+    {
+      "a": "c14",
+      "b": "c15",
+      "type": "road"
+    }
+  ],
+  "seed": 101,
+  "shape": {
+    "kind": "mainland",
+    "rivers": [
+      [
+        [
+          1599,
+          355
+        ],
+        [
+          1537,
+          346
+        ],
+        [
+          1475,
+          341
+        ],
+        [
+          1413,
+          343
+        ],
+        [
+          1350,
+          352
+        ],
+        [
+          1288,
+          365
+        ],
+        [
+          1225,
+          379
+        ],
+        [
+          1162,
+          392
+        ],
+        [
+          1100,
+          398
+        ],
+        [
+          1038,
+          396
+        ],
+        [
+          976,
+          385
+        ],
+        [
+          915,
+          365
+        ],
+        [
+          854,
+          340
+        ],
+        [
+          792,
+          313
+        ],
+        [
+          731,
+          289
+        ],
+        [
+          670,
+          272
+        ],
+        [
+          608,
+          262
+        ],
+        [
+          546,
+          262
+        ],
+        [
+          483,
+          270
+        ],
+        [
+          421,
+          282
+        ],
+        [
+          358,
+          295
+        ],
+        [
+          296,
+          306
+        ],
+        [
+          233,
+          311
+        ],
+        [
+          171,
+          310
+        ],
+        [
+          110,
+          302
+        ]
+      ]
+    ]
+  },
+  "version": 1
+}

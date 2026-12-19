@@ -1,0 +1,890 @@
+{
+  "age": 1,
+  "attempt_seed": 1967051753,
+  "biome": "great_river",
+  "canvas": [
+    1600.0,
+    900.0
+  ],
+  "capitals": {
+    "player": "c03",
+    "rival": "c14"
+  },
+  "checks": {
+    "capital_distance": 5,
+    "capital_distance_ok": true,
+    "connected": true,
+    "degree_ok": true,
+    "disjoint_routes": 2,
+    "expansion_room": 3,
+    "hard_ok": true,
+    "home_value": [
+      34.5,
+      30.5
+    ],
+    "home_value_gap": 0.123,
+    "link_mix": {
+      "river": 0.29,
+      "road": 0.67,
+      "sea": 0.0,
+      "trail": 0.04
+    },
+    "middle_centrality": 0.667,
+    "min_spacing": 199.4,
+    "movement_connected": true,
+    "passed": true,
+    "planar": true,
+    "soft_ok": true,
+    "swaps": 2,
+    "tries": 1
+  },
+  "cities": [
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c01",
+      "name": "Feney",
+      "owner": "player",
+      "pos": [
+        151,
+        217
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "musket"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c02",
+      "name": "Wilholm",
+      "owner": null,
+      "pos": [
+        200,
+        744
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "musket",
+        "fur"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c03",
+      "name": "Lisbank",
+      "owner": "player",
+      "pos": [
+        384,
+        267
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "settler"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c04",
+      "name": "Calham",
+      "owner": "player",
+      "pos": [
+        578,
+        210
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "sugar"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c05",
+      "name": "Wilbank",
+      "owner": null,
+      "pos": [
+        632,
+        552
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c06",
+      "name": "Dunmouth",
+      "owner": null,
+      "pos": [
+        619,
+        755
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket"
+      ],
+      "tags": [
+        "coastal",
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c07",
+      "name": "Bracwick",
+      "owner": null,
+      "pos": [
+        806,
+        126
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "coin1",
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c08",
+      "name": "Rorham",
+      "owner": null,
+      "pos": [
+        775,
+        384
+      ],
+      "prestige": 3,
+      "settler_required": true,
+      "symbols": [
+        "boat",
+        "wagon",
+        "coin2"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c09",
+      "name": "Caling",
+      "owner": null,
+      "pos": [
+        974,
+        396
+      ],
+      "prestige": 2,
+      "settler_required": true,
+      "symbols": [
+        "settler",
+        "wagon"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c10",
+      "name": "Wilwick",
+      "owner": null,
+      "pos": [
+        1028,
+        747
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "wagon"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c11",
+      "name": "Merrbrook",
+      "owner": "rival",
+      "pos": [
+        1222,
+        413
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "musket"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c12",
+      "name": "Caley",
+      "owner": "rival",
+      "pos": [
+        1318,
+        202
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "sugar"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c13",
+      "name": "Merrwick",
+      "owner": null,
+      "pos": [
+        1241,
+        672
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "fur",
+        "wagon",
+        "boat"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c14",
+      "name": "Bracham",
+      "owner": "rival",
+      "pos": [
+        1512,
+        358
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c15",
+      "name": "Lisham",
+      "owner": null,
+      "pos": [
+        1480,
+        754
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "coin1",
+        "settler"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    }
+  ],
+  "independents": [],
+  "links": [
+    {
+      "a": "c01",
+      "b": "c02",
+      "type": "trail"
+    },
+    {
+      "a": "c02",
+      "b": "c03",
+      "type": "road"
+    },
+    {
+      "a": "c01",
+      "b": "c03",
+      "type": "river"
+    },
+    {
+      "a": "c03",
+      "b": "c04",
+      "type": "river"
+    },
+    {
+      "a": "c03",
+      "b": "c05",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c06",
+      "type": "river"
+    },
+    {
+      "a": "c02",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c04",
+      "b": "c07",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c08",
+      "type": "river"
+    },
+    {
+      "a": "c04",
+      "b": "c08",
+      "type": "road"
+    },
+    {
+      "a": "c07",
+      "b": "c08",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c09",
+      "type": "river"
+    },
+    {
+      "a": "c07",
+      "b": "c09",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c06",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c11",
+      "type": "river"
+    },
+    {
+      "a": "c11",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c12",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c14",
+      "type": "river"
+    },
+    {
+      "a": "c14",
+      "b": "c15",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c15",
+      "type": "road"
+    }
+  ],
+  "seed": 202,
+  "shape": {
+    "kind": "river",
+    "rivers": [
+      [
+        [
+          594,
+          0
+        ],
+        [
+          594,
+          37
+        ],
+        [
+          585,
+          75
+        ],
+        [
+          571,
+          112
+        ],
+        [
+          555,
+          150
+        ],
+        [
+          541,
+          188
+        ],
+        [
+          536,
+          225
+        ],
+        [
+          541,
+          263
+        ],
+        [
+          557,
+          300
+        ],
+        [
+          583,
+          337
+        ],
+        [
+          614,
+          374
+        ],
+        [
+          645,
+          411
+        ],
+        [
+          670,
+          449
+        ],
+        [
+          685,
+          486
+        ],
+        [
+          687,
+          523
+        ],
+        [
+          677,
+          561
+        ],
+        [
+          657,
+          599
+        ],
+        [
+          631,
+          637
+        ],
+        [
+          606,
+          674
+        ],
+        [
+          587,
+          712
+        ],
+        [
+          576,
+          750
+        ],
+        [
+          574,
+          787
+        ],
+        [
+          581,
+          825
+        ],
+        [
+          593,
+          862
+        ],
+        [
+          605,
+          900
+        ]
+      ],
+      [
+        [
+          0,
+          92
+        ],
+        [
+          20,
+          105
+        ],
+        [
+          41,
+          119
+        ],
+        [
+          61,
+          132
+        ],
+        [
+          83,
+          143
+        ],
+        [
+          105,
+          152
+        ],
+        [
+          128,
+          157
+        ],
+        [
+          152,
+          159
+        ],
+        [
+          177,
+          158
+        ],
+        [
+          203,
+          155
+        ],
+        [
+          229,
+          150
+        ],
+        [
+          255,
+          146
+        ],
+        [
+          281,
+          144
+        ],
+        [
+          306,
+          144
+        ],
+        [
+          329,
+          147
+        ],
+        [
+          352,
+          155
+        ],
+        [
+          373,
+          166
+        ],
+        [
+          393,
+          179
+        ],
+        [
+          413,
+          195
+        ],
+        [
+          433,
+          211
+        ],
+        [
+          453,
+          226
+        ],
+        [
+          474,
+          240
+        ],
+        [
+          495,
+          251
+        ],
+        [
+          517,
+          258
+        ],
+        [
+          541,
+          263
+        ]
+      ],
+      [
+        [
+          1600,
+          308
+        ],
+        [
+          1560,
+          311
+        ],
+        [
+          1521,
+          311
+        ],
+        [
+          1481,
+          309
+        ],
+        [
+          1441,
+          307
+        ],
+        [
+          1401,
+          308
+        ],
+        [
+          1363,
+          313
+        ],
+        [
+          1325,
+          324
+        ],
+        [
+          1287,
+          340
+        ],
+        [
+          1251,
+          360
+        ],
+        [
+          1214,
+          381
+        ],
+        [
+          1178,
+          402
+        ],
+        [
+          1141,
+          420
+        ],
+        [
+          1103,
+          432
+        ],
+        [
+          1064,
+          438
+        ],
+        [
+          1025,
+          437
+        ],
+        [
+          984,
+          432
+        ],
+        [
+          944,
+          425
+        ],
+        [
+          903,
+          418
+        ],
+        [
+          863,
+          413
+        ],
+        [
+          823,
+          412
+        ],
+        [
+          784,
+          416
+        ],
+        [
+          746,
+          425
+        ],
+        [
+          708,
+          436
+        ],
+        [
+          670,
+          449
+        ]
+      ],
+      [
+        [
+          0,
+          83
+        ],
+        [
+          23,
+          103
+        ],
+        [
+          48,
+          121
+        ],
+        [
+          73,
+          138
+        ],
+        [
+          100,
+          152
+        ],
+        [
+          128,
+          163
+        ],
+        [
+          158,
+          172
+        ],
+        [
+          188,
+          178
+        ],
+        [
+          220,
+          182
+        ],
+        [
+          252,
+          185
+        ],
+        [
+          284,
+          190
+        ],
+        [
+          314,
+          196
+        ],
+        [
+          344,
+          205
+        ],
+        [
+          371,
+          217
+        ],
+        [
+          397,
+          232
+        ],
+        [
+          422,
+          251
+        ],
+        [
+          445,
+          272
+        ],
+        [
+          467,
+          294
+        ],
+        [
+          490,
+          317
+        ],
+        [
+          512,
+          339
+        ],
+        [
+          536,
+          359
+        ],
+        [
+          561,
+          376
+        ],
+        [
+          588,
+          390
+        ],
+        [
+          616,
+          402
+        ],
+        [
+          645,
+          411
+        ]
+      ]
+    ]
+  },
+  "version": 1
+}

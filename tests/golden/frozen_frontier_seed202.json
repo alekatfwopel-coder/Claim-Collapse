@@ -1,0 +1,611 @@
+{
+  "age": 1,
+  "attempt_seed": 1967052015,
+  "biome": "frozen_frontier",
+  "canvas": [
+    1600.0,
+    900.0
+  ],
+  "capitals": {
+    "player": "c03",
+    "rival": "c16"
+  },
+  "checks": {
+    "capital_distance": 5,
+    "capital_distance_ok": true,
+    "connected": true,
+    "degree_ok": true,
+    "disjoint_routes": 2,
+    "expansion_room": 3,
+    "hard_ok": true,
+    "home_value": [
+      25.0,
+      28.5
+    ],
+    "home_value_gap": 0.131,
+    "link_mix": {
+      "river": 0.16,
+      "road": 0.68,
+      "sea": 0.0,
+      "trail": 0.16
+    },
+    "middle_centrality": 0.64,
+    "min_spacing": 188.5,
+    "movement_connected": true,
+    "passed": true,
+    "planar": true,
+    "soft_ok": true,
+    "swaps": 0,
+    "tries": 1
+  },
+  "cities": [
+    {
+      "centrality": 0.75,
+      "fort": false,
+      "id": "c01",
+      "name": "Tarngard",
+      "owner": null,
+      "pos": [
+        111,
+        796
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket",
+        "settler"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c02",
+      "name": "Stavpine",
+      "owner": "player",
+      "pos": [
+        226,
+        353
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "coin2",
+        "boat"
+      ],
+      "tags": [
+        "river",
+        "lake"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c03",
+      "name": "Vidgard",
+      "owner": "player",
+      "pos": [
+        423,
+        188
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "settler"
+      ],
+      "tags": [],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c04",
+      "name": "Greyfell",
+      "owner": null,
+      "pos": [
+        421,
+        540
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "fur",
+        "boat"
+      ],
+      "tags": [
+        "river",
+        "lake"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c05",
+      "name": "Kelmark",
+      "owner": null,
+      "pos": [
+        605,
+        60
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c06",
+      "name": "Elkpine",
+      "owner": "player",
+      "pos": [
+        563,
+        349
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [
+        "river",
+        "lake"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 1.0,
+      "fort": false,
+      "id": "c07",
+      "name": "Norfell",
+      "owner": null,
+      "pos": [
+        671,
+        709
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "musket"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c08",
+      "name": "Holhope",
+      "owner": null,
+      "pos": [
+        882,
+        66
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "coin1"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c09",
+      "name": "Norpine",
+      "owner": null,
+      "pos": [
+        915,
+        587
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "musket"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.8,
+      "fort": true,
+      "id": "c10",
+      "name": "Skelfell",
+      "owner": "ind1",
+      "pos": [
+        1184,
+        103
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "coin1",
+        "fur",
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.571,
+      "fort": false,
+      "id": "c11",
+      "name": "Elkstead",
+      "owner": null,
+      "pos": [
+        1071,
+        700
+      ],
+      "prestige": 2,
+      "settler_required": true,
+      "symbols": [
+        "musket",
+        "coin1"
+      ],
+      "tags": [
+        "lake"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c12",
+      "name": "Stavmoor",
+      "owner": "rival",
+      "pos": [
+        1166,
+        371
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "boat",
+        "wagon"
+      ],
+      "tags": [
+        "river",
+        "lake"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c13",
+      "name": "Stavvik",
+      "owner": "rival",
+      "pos": [
+        1243,
+        620
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.5,
+      "fort": false,
+      "id": "c14",
+      "name": "Brimstead",
+      "owner": null,
+      "pos": [
+        1288,
+        803
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.857,
+      "fort": false,
+      "id": "c15",
+      "name": "Vidwater",
+      "owner": "ind1",
+      "pos": [
+        1430,
+        126
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "musket",
+        "fur"
+      ],
+      "tags": [],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c16",
+      "name": "Kelvik",
+      "owner": "rival",
+      "pos": [
+        1417,
+        509
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "boat"
+      ],
+      "tags": [
+        "river"
+      ],
+      "tier": "capital"
+    }
+  ],
+  "independents": [
+    {
+      "cities": [
+        "c10",
+        "c15"
+      ],
+      "id": "ind1"
+    }
+  ],
+  "links": [
+    {
+      "a": "c01",
+      "b": "c02",
+      "type": "trail"
+    },
+    {
+      "a": "c02",
+      "b": "c04",
+      "type": "river"
+    },
+    {
+      "a": "c01",
+      "b": "c04",
+      "type": "road"
+    },
+    {
+      "a": "c03",
+      "b": "c05",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c03",
+      "b": "c06",
+      "type": "road"
+    },
+    {
+      "a": "c02",
+      "b": "c03",
+      "type": "road"
+    },
+    {
+      "a": "c04",
+      "b": "c06",
+      "type": "river"
+    },
+    {
+      "a": "c06",
+      "b": "c07",
+      "type": "trail"
+    },
+    {
+      "a": "c04",
+      "b": "c07",
+      "type": "road"
+    },
+    {
+      "a": "c05",
+      "b": "c08",
+      "type": "road"
+    },
+    {
+      "a": "c07",
+      "b": "c09",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c09",
+      "type": "trail"
+    },
+    {
+      "a": "c09",
+      "b": "c11",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c12",
+      "type": "river"
+    },
+    {
+      "a": "c08",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c12",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c13",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c11",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c15",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c16",
+      "type": "river"
+    },
+    {
+      "a": "c12",
+      "b": "c16",
+      "type": "road"
+    },
+    {
+      "a": "c15",
+      "b": "c16",
+      "type": "trail"
+    }
+  ],
+  "seed": 202,
+  "shape": {
+    "kind": "lakes",
+    "rivers": [
+      [
+        [
+          1082,
+          525
+        ],
+        [
+          1104,
+          522
+        ],
+        [
+          1126,
+          520
+        ],
+        [
+          1147,
+          522
+        ],
+        [
+          1168,
+          528
+        ],
+        [
+          1189,
+          538
+        ],
+        [
+          1210,
+          550
+        ],
+        [
+          1230,
+          563
+        ],
+        [
+          1251,
+          576
+        ],
+        [
+          1272,
+          587
+        ],
+        [
+          1293,
+          593
+        ],
+        [
+          1315,
+          595
+        ],
+        [
+          1337,
+          592
+        ],
+        [
+          1359,
+          584
+        ],
+        [
+          1382,
+          574
+        ],
+        [
+          1405,
+          562
+        ],
+        [
+          1427,
+          551
+        ],
+        [
+          1450,
+          542
+        ],
+        [
+          1472,
+          538
+        ],
+        [
+          1494,
+          537
+        ],
+        [
+          1515,
+          541
+        ],
+        [
+          1537,
+          548
+        ],
+        [
+          1557,
+          556
+        ],
+        [
+          1578,
+          565
+        ],
+        [
+          1600,
+          573
+        ]
+      ]
+    ]
+  },
+  "version": 1
+}

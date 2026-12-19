@@ -1,0 +1,23 @@
+; Engine configuration file.
+; Godot 4 stores this as plain text so any editor or coding tool can read it.
+
+config_version=5
+
+[application]
+
+config/name="Claim & Collapse"
+config/description="Roguelike area control deckbuilder."
+run/main_scene="res://scenes/map_viewer.tscn"
+config/features=PackedStringArray("4.7")
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
