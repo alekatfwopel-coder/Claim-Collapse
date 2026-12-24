@@ -1,0 +1,514 @@
+{
+  "age": 1,
+  "attempt_seed": 1967542469,
+  "biome": "archipelago",
+  "canvas": [
+    1600.0,
+    900.0
+  ],
+  "capitals": {
+    "player": "c01",
+    "rival": "c15"
+  },
+  "checks": {
+    "capital_distance": 5,
+    "capital_distance_ok": true,
+    "connected": true,
+    "degree_ok": true,
+    "disjoint_routes": 2,
+    "expansion_room": 3,
+    "hard_ok": true,
+    "home_value": [
+      34.0,
+      35.5
+    ],
+    "home_value_gap": 0.043,
+    "link_mix": {
+      "river": 0.0,
+      "road": 0.58,
+      "sea": 0.38,
+      "trail": 0.04
+    },
+    "middle_centrality": 0.652,
+    "min_spacing": 163.8,
+    "movement_connected": true,
+    "passed": true,
+    "planar": true,
+    "soft_ok": true,
+    "swaps": 0,
+    "tries": 3
+  },
+  "cities": [
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c01",
+      "name": "Kaisa",
+      "owner": "player",
+      "pos": [
+        218,
+        530
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c02",
+      "name": "Ilonu",
+      "owner": null,
+      "pos": [
+        345,
+        179
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "coin1",
+        "spice"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.333,
+      "fort": false,
+      "id": "c03",
+      "name": "Rhenu",
+      "owner": "player",
+      "pos": [
+        302,
+        790
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "wagon",
+        "coin1"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.571,
+      "fort": false,
+      "id": "c04",
+      "name": "Coratel",
+      "owner": null,
+      "pos": [
+        596,
+        119
+      ],
+      "prestige": 1,
+      "settler_required": true,
+      "symbols": [
+        "coin1",
+        "musket",
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c05",
+      "name": "Ilomo",
+      "owner": "player",
+      "pos": [
+        506,
+        709
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "sugar"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c06",
+      "name": "Onomo",
+      "owner": null,
+      "pos": [
+        696,
+        409
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "wagon",
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.857,
+      "fort": false,
+      "id": "c07",
+      "name": "Veynu",
+      "owner": null,
+      "pos": [
+        797,
+        280
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "ship",
+        "spice"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.857,
+      "fort": false,
+      "id": "c08",
+      "name": "Onovey",
+      "owner": "ind1",
+      "pos": [
+        1029,
+        350
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "coin1",
+        "wagon",
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.8,
+      "fort": false,
+      "id": "c09",
+      "name": "Kainde",
+      "owner": null,
+      "pos": [
+        1020,
+        571
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.571,
+      "fort": false,
+      "id": "c10",
+      "name": "Tualio",
+      "owner": null,
+      "pos": [
+        1191,
+        254
+      ],
+      "prestige": 2,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.5,
+      "fort": false,
+      "id": "c11",
+      "name": "Rhemo",
+      "owner": null,
+      "pos": [
+        1236,
+        70
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "wagon"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    },
+    {
+      "centrality": 0.667,
+      "fort": false,
+      "id": "c12",
+      "name": "Kairin",
+      "owner": "ind1",
+      "pos": [
+        1187,
+        479
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "settler"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.4,
+      "fort": false,
+      "id": "c13",
+      "name": "Palaka",
+      "owner": "rival",
+      "pos": [
+        1210,
+        678
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "wagon"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c14",
+      "name": "Selnu",
+      "owner": "rival",
+      "pos": [
+        1361,
+        274
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "sugar"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "port"
+    },
+    {
+      "centrality": 0.0,
+      "fort": false,
+      "id": "c15",
+      "name": "Marande",
+      "owner": "rival",
+      "pos": [
+        1431,
+        475
+      ],
+      "prestige": 3,
+      "settler_required": false,
+      "symbols": [
+        "coin2",
+        "ship"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "capital"
+    },
+    {
+      "centrality": 0.286,
+      "fort": false,
+      "id": "c16",
+      "name": "Veyka",
+      "owner": null,
+      "pos": [
+        1523,
+        772
+      ],
+      "prestige": 1,
+      "settler_required": false,
+      "symbols": [
+        "settler",
+        "coin1"
+      ],
+      "tags": [
+        "coastal"
+      ],
+      "tier": "village"
+    }
+  ],
+  "independents": [
+    {
+      "cities": [
+        "c08",
+        "c12"
+      ],
+      "id": "ind1"
+    }
+  ],
+  "links": [
+    {
+      "a": "c01",
+      "b": "c03",
+      "type": "road"
+    },
+    {
+      "a": "c03",
+      "b": "c05",
+      "type": "road"
+    },
+    {
+      "a": "c01",
+      "b": "c05",
+      "type": "road"
+    },
+    {
+      "a": "c02",
+      "b": "c04",
+      "type": "road"
+    },
+    {
+      "a": "c01",
+      "b": "c02",
+      "type": "sea"
+    },
+    {
+      "a": "c05",
+      "b": "c06",
+      "type": "sea"
+    },
+    {
+      "a": "c06",
+      "b": "c07",
+      "type": "road"
+    },
+    {
+      "a": "c04",
+      "b": "c07",
+      "type": "sea"
+    },
+    {
+      "a": "c07",
+      "b": "c08",
+      "type": "sea"
+    },
+    {
+      "a": "c06",
+      "b": "c09",
+      "type": "sea"
+    },
+    {
+      "a": "c08",
+      "b": "c09",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c10",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c11",
+      "type": "road"
+    },
+    {
+      "a": "c09",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c08",
+      "b": "c12",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c12",
+      "type": "sea"
+    },
+    {
+      "a": "c12",
+      "b": "c13",
+      "type": "sea"
+    },
+    {
+      "a": "c09",
+      "b": "c13",
+      "type": "sea"
+    },
+    {
+      "a": "c11",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c10",
+      "b": "c14",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c15",
+      "type": "road"
+    },
+    {
+      "a": "c14",
+      "b": "c15",
+      "type": "sea"
+    },
+    {
+      "a": "c15",
+      "b": "c16",
+      "type": "road"
+    },
+    {
+      "a": "c13",
+      "b": "c16",
+      "type": "trail"
+    }
+  ],
+  "seed": 202,
+  "shape": {
+    "kind": "islands",
+    "rivers": []
+  },
+  "version": 1
+}
