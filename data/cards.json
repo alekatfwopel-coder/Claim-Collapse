@@ -1,0 +1,751 @@
+{
+ "_comment": "Card and power data (design doc tab 'Card list v0.1'). Effects are interpreted by src/rules/game_state.gd: see the EFFECTS notes there.",
+ "powers": {
+  "valdoro": {
+   "name": "Valdoro Crown",
+   "flavour": "Conquistadors",
+   "color": "#c9a227",
+   "signature": "Treasure Fleet",
+   "signature_text": "Sieges you start open with +1 strength. Capturing a city pays gold equal to its Prestige, but adds 1 Unrest.",
+   "capital_symbols": [
+    "musket",
+    "coin1"
+   ],
+   "starter": [
+    "regulars",
+    "conquistador",
+    "colonists",
+    "colonists",
+    "galleon",
+    "siege_cannon",
+    "governor"
+   ]
+  },
+  "belcourt": {
+   "name": "Maison Belcourt",
+   "flavour": "Haughty high-society aristocrats",
+   "color": "#7b5ea7",
+   "signature": "Grand Patronage",
+   "signature_text": "Promote costs 3 gold instead of 5, and each Promoted card scores +1 Prestige.",
+   "capital_symbols": [
+    "coin2",
+    "boat"
+   ],
+   "starter": [
+    "regulars",
+    "militia",
+    "colonists",
+    "envoy",
+    "courtier",
+    "salon_invitation",
+    "governor"
+   ]
+  },
+  "austerholt": {
+   "name": "Austerholt Covenant",
+   "flavour": "Severe Anglo-Dutch Protestants",
+   "color": "#3f5f7a",
+   "signature": "Plain Living",
+   "signature_text": "Each Town you hold draws you +1 card at refill (max +2).",
+   "capital_symbols": [
+    "settler",
+    "wagon"
+   ],
+   "starter": [
+    "regulars",
+    "militia",
+    "colonists",
+    "colonists",
+    "merchant",
+    "meeting_house",
+    "governor"
+   ]
+  },
+  "zahir": {
+   "name": "Zahir Sultanate",
+   "flavour": "Ottoman and Berber corsairs and caravans",
+   "color": "#2e8b74",
+   "signature": "Corsairs and Caravans",
+   "signature_text": "Ship symbols also count as Raid. A successful raid steals 2 gold from the rival.",
+   "capital_symbols": [
+    "ship",
+    "coin1"
+   ],
+   "starter": [
+    "regulars",
+    "corsair_galley",
+    "caravan",
+    "colonists",
+    "merchant",
+    "janissaries",
+    "governor"
+   ]
+  },
+  "marevento": {
+   "name": "Serene Marevento",
+   "flavour": "Scheming Venetian condottieri in masks",
+   "color": "#a33b52",
+   "signature": "Masks and Contracts",
+   "signature_text": "Once per turn, Bribe: flip an enemy or independent village next to your city by paying 2 gold per Prestige, without a siege.",
+   "capital_symbols": [
+    "coin2",
+    "ship"
+   ],
+   "starter": [
+    "militia",
+    "colonists",
+    "merchant",
+    "galleon",
+    "condottiere_captain",
+    "masked_agent",
+    "governor"
+   ]
+  }
+ },
+ "cards": {
+  "regulars": {
+   "name": "Regulars",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "musket"
+   ],
+   "text": ""
+  },
+  "militia": {
+   "name": "Militia",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 2,
+   "symbols": [
+    "musket"
+   ],
+   "text": "Blocks a Raid on any city you hold.",
+   "block_raid": true
+  },
+  "colonists": {
+   "name": "Colonists",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "settler",
+    "wagon"
+   ],
+   "text": ""
+  },
+  "galleon": {
+   "name": "Galleon",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "ship",
+    "musket"
+   ],
+   "text": ""
+  },
+  "merchant": {
+   "name": "Merchant",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 2,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Trade: sell every Goods card in hand for 1 gold each (2 if you hold a Port).",
+   "action": "trade"
+  },
+  "governor": {
+   "name": "Governor",
+   "power": "neutral",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [],
+   "text": "Govern: remove up to 2 Unrest or Ruin cards in hand for this campaign, then draw 1.",
+   "action": "govern"
+  },
+  "envoy": {
+   "name": "Envoy",
+   "power": "neutral",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [
+    "boat",
+    "raid"
+   ],
+   "text": "Raid 1."
+  },
+  "siege_cannon": {
+   "name": "Siege Cannon",
+   "power": "neutral",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "cannon"
+   ],
+   "text": "Cannon: +2 siege strength when attacking, costs 1 gold to fire."
+  },
+  "harbour_master": {
+   "name": "Harbour Master",
+   "power": "neutral",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "ship",
+    "coin1"
+   ],
+   "text": ""
+  },
+  "field_surgeon": {
+   "name": "Field Surgeon",
+   "power": "neutral",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [
+    "settler"
+   ],
+   "text": "Free: remove 1 Unrest from hand for this campaign.",
+   "free": [
+    {
+     "op": "remove_unrest",
+     "n": 1
+    }
+   ]
+  },
+  "cartographer": {
+   "name": "Cartographer",
+   "power": "neutral",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "boat",
+    "wagon"
+   ],
+   "text": "When played: draw 1.",
+   "on_play": [
+    {
+     "op": "draw",
+     "n": 1
+    }
+   ]
+  },
+  "road_builders": {
+   "name": "Road Builders",
+   "power": "neutral",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "wagon"
+   ],
+   "text": "Rewrite: turn the longest trail touching your cities into a road.",
+   "keyword": "Rewrite",
+   "action": "rewrite"
+  },
+  "fort_engineers": {
+   "name": "Fort Engineers",
+   "power": "neutral",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "wagon"
+   ],
+   "text": "Annex: attach to your best City card in hand. While you hold that city it counts as Fortified.",
+   "keyword": "Annex",
+   "action": "annex"
+  },
+  "printing_press": {
+   "name": "Printing Press",
+   "power": "neutral",
+   "rarity": "uncommon",
+   "cost": 5,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Inscribe a Coin 1 onto another Charter card in hand for the rest of the run. Then this card is Spent.",
+   "keyword": "Inscribe",
+   "action": "inscribe",
+   "inscribe": "coin1"
+  },
+  "veteran_regiment": {
+   "name": "Veteran Regiment",
+   "power": "neutral",
+   "rarity": "rare",
+   "cost": 6,
+   "symbols": [
+    "musket",
+    "musket"
+   ],
+   "text": "Veteran: +1 Musket for each siege it has won this run (max +2).",
+   "keyword": "Veteran",
+   "veteran": 2
+  },
+  "royal_charter": {
+   "name": "Royal Charter",
+   "power": "neutral",
+   "rarity": "rare",
+   "cost": 7,
+   "symbols": [
+    "settler",
+    "ship"
+   ],
+   "text": "Free: this turn, Settle needs no connected City card.",
+   "free": [
+    {
+     "op": "flag",
+     "flag": "settle_no_origin"
+    }
+   ]
+  },
+  "conquistador": {
+   "name": "Conquistador",
+   "power": "valdoro",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "musket",
+    "wagon"
+   ],
+   "text": "+1 strength when besieging a village.",
+   "village_siege_bonus": 1
+  },
+  "gold_fever": {
+   "name": "Gold Fever",
+   "power": "valdoro",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Free: gain 2 gold and 1 Unrest.",
+   "free": [
+    {
+     "op": "gold",
+     "n": 2
+    },
+    {
+     "op": "unrest",
+     "n": 1
+    }
+   ]
+  },
+  "mission": {
+   "name": "Mission",
+   "power": "valdoro",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "settler"
+   ],
+   "text": "Free: if you hold 4 or more cities, Promote this card at no cost.",
+   "free": [
+    {
+     "op": "promote_self",
+     "min_cities": 4
+    }
+   ]
+  },
+  "tercio": {
+   "name": "Tercio",
+   "power": "valdoro",
+   "rarity": "uncommon",
+   "cost": 5,
+   "symbols": [
+    "musket",
+    "musket"
+   ],
+   "text": "Defending: +1 strength.",
+   "defend_bonus": 1
+  },
+  "plunder_train": {
+   "name": "Plunder Train",
+   "power": "valdoro",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "wagon",
+    "coin1"
+   ],
+   "text": "Grow: +1 Coin each time you win a siege this run (max Coin 4).",
+   "keyword": "Grow",
+   "grow": {
+    "on": "siege_win",
+    "max": 4
+   }
+  },
+  "el_dorado_map": {
+   "name": "El Dorado Map",
+   "power": "valdoro",
+   "rarity": "rare",
+   "cost": 6,
+   "symbols": [
+    "boat"
+   ],
+   "text": "Free: this turn, Settle needs no Settler card.",
+   "free": [
+    {
+     "op": "flag",
+     "flag": "settle_no_settler"
+    }
+   ]
+  },
+  "courtier": {
+   "name": "Courtier",
+   "power": "belcourt",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Free: Promote your weakest Charter card in hand by paying 3 gold.",
+   "free": [
+    {
+     "op": "promote_weakest",
+     "cost": 3
+    }
+   ]
+  },
+  "salon_invitation": {
+   "name": "Salon Invitation",
+   "power": "belcourt",
+   "rarity": "starter",
+   "cost": 2,
+   "symbols": [],
+   "text": "Free: draw 2.",
+   "free": [
+    {
+     "op": "draw",
+     "n": 2
+    }
+   ]
+  },
+  "grand_ball": {
+   "name": "Grand Ball",
+   "power": "belcourt",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "coin2"
+   ],
+   "text": "Free: gain 1 gold for each card you Promoted this campaign.",
+   "free": [
+    {
+     "op": "gold_per_promoted"
+    }
+   ]
+  },
+  "gilded_regiment": {
+   "name": "Gilded Regiment",
+   "power": "belcourt",
+   "rarity": "uncommon",
+   "cost": 5,
+   "symbols": [
+    "musket",
+    "musket",
+    "coin1"
+   ],
+   "text": ""
+  },
+  "royal_patent": {
+   "name": "Royal Patent",
+   "power": "belcourt",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "settler"
+   ],
+   "text": "Annex: attach to your best City card in hand. While you hold that city it scores as a Town.",
+   "keyword": "Annex",
+   "action": "annex",
+   "annex": "town"
+  },
+  "treaty_of_friendship": {
+   "name": "Treaty of Friendship",
+   "power": "belcourt",
+   "rarity": "rare",
+   "cost": 6,
+   "symbols": [
+    "boat"
+   ],
+   "text": "Free: take one independent city next to your cities without a fight. Fleeting.",
+   "free": [
+    {
+     "op": "take_independent"
+    }
+   ],
+   "fleeting": true
+  },
+  "meeting_house": {
+   "name": "Meeting House",
+   "power": "austerholt",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "settler"
+   ],
+   "text": "Free: this turn, Develop needs no Settler card.",
+   "free": [
+    {
+     "op": "flag",
+     "flag": "develop_no_settler"
+    }
+   ]
+  },
+  "plain_sermon": {
+   "name": "Plain Sermon",
+   "power": "austerholt",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [],
+   "text": "Free: remove 1 Unrest from hand for this campaign. Draw 1.",
+   "free": [
+    {
+     "op": "remove_unrest",
+     "n": 1
+    },
+    {
+     "op": "draw",
+     "n": 1
+    }
+   ]
+  },
+  "joint_stock_venture": {
+   "name": "Joint-Stock Venture",
+   "power": "austerholt",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "At campaign end, if you won, gain 3 run gold.",
+   "win_gold": 3
+  },
+  "covenant_militia": {
+   "name": "Covenant Militia",
+   "power": "austerholt",
+   "rarity": "uncommon",
+   "cost": 3,
+   "symbols": [
+    "musket"
+   ],
+   "text": "+1 Musket for each Town you hold (max +2). Blocks a Raid.",
+   "musket_per_town": 2,
+   "block_raid": true
+  },
+  "surveyor": {
+   "name": "Surveyor",
+   "power": "austerholt",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "wagon",
+    "settler"
+   ],
+   "text": "Rewrite: turn the longest trail touching your cities into a road.",
+   "keyword": "Rewrite",
+   "action": "rewrite"
+  },
+  "iron_discipline": {
+   "name": "Iron Discipline",
+   "power": "austerholt",
+   "rarity": "rare",
+   "cost": 6,
+   "symbols": [],
+   "text": "Inscribe a Musket onto another Charter card in hand for the rest of the run. Then this card is Spent.",
+   "keyword": "Inscribe",
+   "action": "inscribe",
+   "inscribe": "musket"
+  },
+  "corsair_galley": {
+   "name": "Corsair Galley",
+   "power": "zahir",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "ship",
+    "musket"
+   ],
+   "text": ""
+  },
+  "caravan": {
+   "name": "Caravan",
+   "power": "zahir",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "wagon",
+    "coin1"
+   ],
+   "text": ""
+  },
+  "janissaries": {
+   "name": "Janissaries",
+   "power": "zahir",
+   "rarity": "starter",
+   "cost": 4,
+   "symbols": [
+    "musket",
+    "musket"
+   ],
+   "text": "Can't be used to Raid.",
+   "no_raid": true
+  },
+  "barbary_raid": {
+   "name": "Barbary Raid",
+   "power": "zahir",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [
+    "ship",
+    "raid",
+    "raid"
+   ],
+   "text": "Raid 2."
+  },
+  "bazaar": {
+   "name": "Bazaar",
+   "power": "zahir",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "coin2",
+    "silver"
+   ],
+   "text": "Grow: +1 Coin each time you play it (max Coin 4).",
+   "keyword": "Grow",
+   "grow": {
+    "on": "play",
+    "max": 4
+   }
+  },
+  "grand_vizier": {
+   "name": "Grand Vizier",
+   "power": "zahir",
+   "rarity": "rare",
+   "cost": 6,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Free: the rival must pick a new Intent target. Draw 1.",
+   "free": [
+    {
+     "op": "cancel_intent"
+    },
+    {
+     "op": "draw",
+     "n": 1
+    }
+   ]
+  },
+  "condottiere_captain": {
+   "name": "Condottiere Captain",
+   "power": "marevento",
+   "rarity": "starter",
+   "cost": 3,
+   "symbols": [
+    "musket",
+    "musket"
+   ],
+   "text": "Mercenary. Gain 1 Unrest when the campaign ends.",
+   "leave_unrest": 1
+  },
+  "masked_agent": {
+   "name": "Masked Agent",
+   "power": "marevento",
+   "rarity": "starter",
+   "cost": 2,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Free: look at the rival's hand and draw 1.",
+   "free": [
+    {
+     "op": "peek"
+    },
+    {
+     "op": "draw",
+     "n": 1
+    }
+   ]
+  },
+  "bribe": {
+   "name": "Bribe",
+   "power": "marevento",
+   "rarity": "common",
+   "cost": 3,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Free: your next Bribe this turn costs 2 gold less.",
+   "free": [
+    {
+     "op": "flag",
+     "flag": "cheap_bribe"
+    }
+   ]
+  },
+  "poisoned_chalice": {
+   "name": "Poisoned Chalice",
+   "power": "marevento",
+   "rarity": "common",
+   "cost": 2,
+   "symbols": [],
+   "text": "Free: shuffle 1 Unrest into the rival's deck.",
+   "free": [
+    {
+     "op": "rival_unrest",
+     "n": 1
+    }
+   ]
+  },
+  "forged_ledger": {
+   "name": "Forged Ledger",
+   "power": "marevento",
+   "rarity": "uncommon",
+   "cost": 4,
+   "symbols": [
+    "coin1"
+   ],
+   "text": "Inscribe a Coin 1 onto another Charter card in hand for the rest of the run. Then this card is Spent.",
+   "keyword": "Inscribe",
+   "action": "inscribe",
+   "inscribe": "coin1"
+  },
+  "doges_council": {
+   "name": "Doge's Council",
+   "power": "marevento",
+   "rarity": "rare",
+   "cost": 7,
+   "symbols": [
+    "coin2",
+    "ship"
+   ],
+   "text": "Free: put two Condottiere Captains into your hand. They leave at campaign end without Unrest.",
+   "free": [
+    {
+     "op": "add_cards",
+     "card": "condottiere_captain",
+     "n": 2,
+     "fleeting": true
+    }
+   ]
+  },
+  "unrest": {
+   "name": "Unrest",
+   "power": "status",
+   "rarity": "status",
+   "cost": 0,
+   "symbols": [],
+   "text": "No use. Holding 3 at the start of your turn makes a city revolt."
+  },
+  "ruin": {
+   "name": "Ruin",
+   "power": "status",
+   "rarity": "status",
+   "cost": 0,
+   "symbols": [],
+   "text": "A city you lost. Turns back into the city if you retake it."
+  }
+ }
+}

@@ -19,6 +19,7 @@ func _init() -> void:
 	_test_determinism(gen)
 	_test_maps(gen)
 	_test_golden(gen, update_golden)
+	EngineTests.new(_check).run_all()
 	print("")
 	if _failures.is_empty():
 		print("All %d checks passed." % _count)

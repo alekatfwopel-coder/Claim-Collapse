@@ -1,0 +1,68 @@
+{
+  "_comment": "Court events. Each choice lists effects: gold n, favor n, card <id>, unrest n (lingering), remove_weakest, upgrade_random. Text plays it straight.",
+  "events": [
+    {
+      "id": "viceroy_tribute",
+      "title": "The Viceroy's Tribute",
+      "text": "A royal envoy arrives with a ledger and a frown. The Crown expects its share of the new lands.",
+      "choices": [
+        {"label": "Pay 40 gold", "effects": [{"op": "gold", "n": -40}, {"op": "favor", "n": 2}], "needs_gold": 40},
+        {"label": "Send him away", "effects": [{"op": "favor", "n": -2}]}
+      ]
+    },
+    {
+      "id": "veterans_petition",
+      "title": "Veterans' Petition",
+      "text": "Old soldiers ask for land in return for their service. They would make fine settlers, or fine soldiers again.",
+      "choices": [
+        {"label": "Grant them land (gain Colonists)", "effects": [{"op": "card", "id": "colonists"}]},
+        {"label": "Re-enlist them (gain Regulars)", "effects": [{"op": "card", "id": "regulars"}]}
+      ]
+    },
+    {
+      "id": "fever_ships",
+      "title": "Fever Ships",
+      "text": "Two ships arrive with sick crews and full holds. Turning them away costs trade; letting them in costs lives.",
+      "choices": [
+        {"label": "Let them in (+50 gold, gain 1 lasting Unrest)", "effects": [{"op": "gold", "n": 50}, {"op": "unrest", "n": 1}]},
+        {"label": "Turn them away", "effects": []}
+      ]
+    },
+    {
+      "id": "cartographers_guild",
+      "title": "The Cartographers' Guild",
+      "text": "Mapmakers offer their latest charts of the coast, for a price.",
+      "choices": [
+        {"label": "Buy the charts (30 gold, gain Cartographer)", "effects": [{"op": "gold", "n": -30}, {"op": "card", "id": "cartographer"}], "needs_gold": 30},
+        {"label": "Decline", "effects": []}
+      ]
+    },
+    {
+      "id": "purge_the_rolls",
+      "title": "Purge the Rolls",
+      "text": "Your quartermaster suggests trimming the payroll of men who do little.",
+      "choices": [
+        {"label": "Dismiss the weakest unit (remove a card)", "effects": [{"op": "remove_weakest"}]},
+        {"label": "Keep everyone", "effects": [{"op": "favor", "n": 1}]}
+      ]
+    },
+    {
+      "id": "royal_foundry",
+      "title": "The Royal Foundry",
+      "text": "The foundry at home has new casting methods and is looking for a patron.",
+      "choices": [
+        {"label": "Fund it (35 gold, upgrade a random card)", "effects": [{"op": "gold", "n": -35}, {"op": "upgrade_random"}], "needs_gold": 35},
+        {"label": "Take a cannon instead (gain Siege Cannon)", "effects": [{"op": "card", "id": "siege_cannon"}]}
+      ]
+    },
+    {
+      "id": "pilgrims",
+      "title": "Pilgrims at the Docks",
+      "text": "Families who left everything behind ask where they may build.",
+      "choices": [
+        {"label": "Welcome them (gain Mission)", "effects": [{"op": "card", "id": "mission"}]},
+        {"label": "Tax their passage (+25 gold)", "effects": [{"op": "gold", "n": 25}, {"op": "favor", "n": -1}]}
+      ]
+    }
+  ]
+}
