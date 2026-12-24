@@ -15,12 +15,14 @@ const PERSONALITY := {
 }
 
 var aggression := 1.0   # raised by Age and for bosses
+var noise := 0.3        # random spread in its choices: higher = more mistakes (easier)
 var rng := RandomNumberGenerator.new()
 
 
-func _init(seed_value: int = 0, aggression_level: float = 1.0) -> void:
+func _init(seed_value: int = 0, aggression_level: float = 1.0, noise_level: float = 0.3) -> void:
 	rng.seed = seed_value
 	aggression = aggression_level
+	noise = noise_level
 
 
 ## Plays the current player's whole turn. Returns the actions taken.
@@ -46,7 +48,7 @@ func choose(gs: GameState) -> Dictionary:
 	var best: Dictionary = actions.back()
 	var best_score := 0.0
 	for a in actions:
-		var s := score(gs, a) + rng.randf() * 0.3
+		var s := score(gs, a) + rng.randf() * noise
 		if s > best_score:
 			best_score = s
 			best = a

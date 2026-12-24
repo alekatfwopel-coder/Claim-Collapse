@@ -1,16 +1,19 @@
 extends SceneTree
 ## AI plays both sides of many campaigns. Reports win rates and typical scores.
-##   godot --headless -s tools/sim_campaigns.gd -- --count=50 [--power=valdoro] [--verbose]
+##   godot --headless -s tools/sim_campaigns.gd -- --count=50 [--power=valdoro] [--age=1] [--verbose]
 
 func _init() -> void:
 	var count := 40
 	var only := ""
 	var verbose := false
+	var age := 0
 	for a in OS.get_cmdline_user_args():
 		if a.begins_with("--count="):
 			count = int(a.get_slice("=", 1))
 		elif a.begins_with("--power="):
 			only = a.get_slice("=", 1)
+		elif a.begins_with("--age="):
+			age = int(a.get_slice("=", 1))
 		elif a == "--verbose":
 			verbose = true
 	var db := CardDB.new()
@@ -25,7 +28,7 @@ func _init() -> void:
 		var b: String = powers[(g / powers.size() + 1 + powers.find(a)) % powers.size()]
 		if b == a:
 			b = powers[(powers.find(a) + 1) % powers.size()]
-		var map := gen.generate(500 + g, biomes[g % biomes.size()], 1 + g % 3)
+		var map := gen.generate(500 + g, biomes[g % biomes.size()], age if age > 0 else 1 + g % 3)
 		var gs := GameState.new()
 		gs.setup(db, map, [a, b], [db.starter_deck(a), db.starter_deck(b)], 900 + g, [true, true])
 		var ais := [RivalAI.new(g), RivalAI.new(g + 7)]

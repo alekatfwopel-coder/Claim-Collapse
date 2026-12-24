@@ -26,6 +26,7 @@ var removals := 0
 var campaigns_won := 0
 var history: Array[String] = []
 var events: Array = []
+var campaign_mask: ShapeMask       # terrain of the campaign map made last, for drawing
 
 
 func _init(card_db: CardDB = null, generator: MapGenerator = null) -> void:
@@ -125,6 +126,7 @@ func current_node() -> Dictionary:
 func make_campaign() -> GameState:
 	var node := current_node()
 	var map := gen.generate(node["seed"], node["biome"], age)
+	campaign_mask = gen.last_mask()
 	var rival_deck: Array = db.starter_deck(node["rival"])
 	var bonus: int = db.rule("rival_age_bonus_cards")[age - 1]
 	if node["type"] == "elite":
@@ -141,17 +143,24 @@ func make_campaign() -> GameState:
 	gs.setup(db, map, [power, node["rival"]], [player_deck, rival_deck], node["seed"] + 17)
 	if node["type"] == "elite" or node["type"] == "boss":
 		gs.players[1]["gold"] += 3
+	elif age == 1:
+		gs.set_hand_bonus(GameState.RIVAL, -1)   # Age 1 rivals are still finding their feet
 	return gs
 
 
-func rival_aggression() -> float:
+## The rival for the current campaign: sharper and bolder in later Ages,
+## at elites and at bosses. Age 1 rivals make more mistakes.
+func make_rival_ai() -> RivalAI:
 	var node := current_node()
-	var a := 0.9 + 0.15 * age
+	var aggression := 0.85 + 0.1 * age
+	var noise: float = [2.0, 1.2, 0.6][age - 1]
 	if node["type"] == "elite":
-		a += 0.2
+		aggression += 0.15
+		noise -= 0.4
 	if node["type"] == "boss":
-		a += 0.35
-	return a
+		aggression += 0.3
+		noise -= 0.6
+	return RivalAI.new(node["seed"], aggression, maxf(noise, 0.3))
 
 
 ## Applies a finished campaign. Returns a summary for the reward screen.
@@ -239,11 +248,11 @@ func shop_stock() -> Array:
 
 
 func price_of(c: Dictionary) -> int:
-	return int(db.def_of(c).get("cost", 3)) * 12 + rng.randi_range(-5, 5)
+	return int(db.def_of(c).get("cost", 3)) * 9 + rng.randi_range(-3, 3)
 
 
 func removal_price() -> int:
-	return 50 + 25 * removals
+	return 40 + 20 * removals
 
 
 func remove_card(uid: int) -> void:

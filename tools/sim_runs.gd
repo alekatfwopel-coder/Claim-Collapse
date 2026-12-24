@@ -23,7 +23,7 @@ func _init() -> void:
 			match node["type"]:
 				"campaign", "elite", "boss":
 					var gs := run.make_campaign()
-					var ais := [RivalAI.new(r), RivalAI.new(r + 3, run.rival_aggression())]
+					var ais := [RivalAI.new(r), run.make_rival_ai()]
 					var turns := 0
 					while not gs.over and turns < 100:
 						ais[gs.current].take_turn(gs)

@@ -86,6 +86,15 @@ func _new_player(index: int, power: String, capital: String, is_ai: bool) -> Dic
 	}
 
 
+## Changes a player's hand size for this campaign (the run uses -1 for easy rivals).
+func set_hand_bonus(i: int, n: int) -> void:
+	var p: Dictionary = players[i]
+	p["hand_bonus"] = n
+	while n < 0 and not p["hand"].is_empty():
+		p["deck"].push_front(p["hand"].pop_back())
+		n += 1
+
+
 func power_name(i: int) -> String:
 	return db.powers[players[i]["power"]]["name"]
 
@@ -547,7 +556,7 @@ func end_turn() -> void:
 	var extra := 0
 	if power_of(current) == "austerholt":
 		extra = mini(towns_held(current), 2)
-	var target: int = int(db.rule("hand_size")) + extra
+	var target: int = int(db.rule("hand_size")) + extra + int(p.get("hand_bonus", 0))
 	if not db.rule("keep_hand"):
 		# Slay the Spire style: the unplayed hand is discarded and a fresh one drawn.
 		p["discard"].append_array(p["hand"])
